@@ -1,0 +1,1 @@
+1. Reference : https://hortonworks.com/tutorial/how-to-process-data-with-apache-hive/
