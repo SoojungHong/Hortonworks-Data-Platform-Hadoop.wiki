@@ -4,6 +4,17 @@
 
 3. HBASE : HBase is a scale-out table store which can support a very high rate of row-level updates over a large amount of data. HBase is based on Hadoop, integrating it with Hive is pretty straightforward as HBase tables can be accessed like native Hive tables.  As a result, a single Hive query can now perform complex operations such as join, union, and aggregation across combinations of HBase and native Hive tables.  Likewise, Hive’s INSERT statement can be used to move data between HBase and native Hive tables, or to reorganize data within the HBase itself.
 
+Under the hood, HBaseStorageHandler is delegating interaction with the HBase table to
+HiveHBaseTableInputFormat and HiveHBaseTableOutputFormat. You can register your HBase table in Hive using those classes directly if you desire. The above statement is roughly equivalent to:
+
+[sql]
+CREATE TABLE foo(…)
+STORED AS
+INPUTFORMAT ‘org.apache.hadoop.hive.hbase.HiveHBaseTableInputFormat’
+OUTPUTFORMAT ‘org.apache.hadoop.hive.hbase.HiveHBaseTableOutputFormat’
+TBLPROPERTIES (‘hbase.table.name’ = ‘bar’);
+[/sql]
+
 4. HBase table from HIVE
 Use the HBaseStorageHandler to register HBase tables with the Hive metastore. You can optionally specify the HBase table as EXTERNAL, in which case Hive will not create to drop that table directly – you’ll have to use the HBase shell to do so.
 
