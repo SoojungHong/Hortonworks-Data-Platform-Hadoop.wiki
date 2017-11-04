@@ -5,4 +5,14 @@
 3. HBase shell commands
 $>ambari-admin-password-reset
 password for 'admin' is 'admin'
+
+4. HBase is Hadoop database for structured or semi-structured data. To use HBase, of course, you need use Hadoop. And you need execute the hbase shell like following.  
+$ hbase shell
+
+5. Creating table in HBase
+Once you execute Hbase shell. create table. 
+hbase(main):001:0> create 'users', 'info'
+
+6. Establish connection to the table in HBase
+HTableInterface usersTable = new HTable("users");
  
