@@ -101,3 +101,6 @@ Starting Ranger-usersync                                  [  OK  ]
 
 10. You can connect to Ambari UI, whooHoo!
 http://localhost:8888
+
+11. when you stop container 
+$docker stop sandbox-hdp
