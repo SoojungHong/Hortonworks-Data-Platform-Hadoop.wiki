@@ -75,3 +75,29 @@ sandbox             latest              fc813bdc4bdd        3 days ago          
     -p 2222:22 \
     sandbox-hdp /usr/sbin/sshd -D
 
+6. start hdp sandbox using following command. remember that you should write repository name you installed. 
+$ docker start sandbox-hdp
+
+7. connect to hdp sandbox using following command 
+$ ssh -p 2222 root@localhost
+
+8. login with password 'hadoop'. It will require to change the password. 
+I changed as 'soojunghong'. 
+
+9. start ambari and HDP service using following command after you login to HDP sandbox. 
+$ /etc/init.d/startup_script start
+
+you will see something like that. 
+# /etc/init.d/startup_script start
+Starting tutorials...                                      [  Ok  ]
+Starting startup_script...
+Starting HDP ...
+Starting mysql                                            [  OK  ]
+Starting Flume                                            [  OK  ]
+Starting Postgre SQL                                      [  OK  ]
+Starting Ranger-admin                                     [  OK  ]
+Starting name node                                        [  OK  ]
+Starting Ranger-usersync                                  [  OK  ]
+
+10. You can connect to Ambari UI, whooHoo!
+http://localhost:8888
