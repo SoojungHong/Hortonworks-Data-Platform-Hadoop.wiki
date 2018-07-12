@@ -19,4 +19,16 @@ Hadoop is an open source framework that is meant for storage and processing of b
 * YARN – The processing framework in Hadoop is YARN. It is used for resource management and provides multiple data processing engines i.e. data science, real-time streaming, and batch processing.
 
 ![](https://www.whizlabs.com/wp-content/uploads/2017/11/Core-Components-of-Hadoop.png)
+
+Each components has their configuration file. 
+
+The different configuration files in Hadoop are –
+
+core-site.xml – This configuration file contains Hadoop core configuration settings, for example, I/O settings, very common for MapReduce and HDFS. It uses hostname a port.
+
+mapred-site.xml – This configuration file specifies a framework name for MapReduce by setting mapreduce.framework.name
+
+hdfs-site.xml – This configuration file contains HDFS daemons configuration settings. It also specifies default block permission and replication checking on HDFS.
+
+yarn-site.xml – This configuration file specifies configuration settings for ResourceManager and NodeManager.
  
