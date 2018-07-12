@@ -31,4 +31,13 @@ mapred-site.xml – This configuration file specifies a framework name for MapRe
 hdfs-site.xml – This configuration file contains HDFS daemons configuration settings. It also specifies default block permission and replication checking on HDFS.
 
 yarn-site.xml – This configuration file specifies configuration settings for ResourceManager and NodeManager.
+
+
+### How do Hadoop MapReduce works?
+
+There are two phases of MapReduce operation.
+
+* Map phase – In this phase, the input data is split by map tasks. The map tasks run in parallel. These split data is used for analysis purpose.
+* Reduce phase- In this phase, the similar split data is aggregated from the entire collection and shows the result.
+
  
